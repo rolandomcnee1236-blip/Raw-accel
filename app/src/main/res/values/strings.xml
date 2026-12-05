@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Raw Accel</string>
+    <string name="nav_lab">Curve Lab</string>
+    <string name="nav_arena">Aim Arena</string>
+    <string name="nav_profiles">Profiles</string>
+    <string name="engine_active">ENGINE ON</string>
+    <string name="engine_bypass">BYPASS 1:1</string>
+    <string name="cd_curve_graph">Interactive mouse acceleration curve graph</string>
+    <string name="cd_rotation_dial">Sensor rotation angle dial preview</string>
+    <string name="cd_crosshair">Aim sandbox crosshair</string>
+    <string name="cd_reset_defaults">Reset curve parameters to defaults</string>
+    <string name="cd_toggle_engine">Toggle acceleration engine bypass</string>
+    <string name="cd_import_json">Import PC Raw Accel settings JSON</string>
+    <string name="cd_export_json">Export PC Raw Accel settings JSON</string>
+    <string name="cd_delete_profile">Delete saved profile</string>
+    <string name="cd_load_profile">Load profile into Curve Lab</string>
+    <string name="cd_add_lut_point">Add LUT control point</string>
+    <string name="cd_remove_lut_point">Remove LUT control point</string>
+</resources>

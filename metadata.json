@@ -1,0 +1,6 @@
+{
+  "name": "Raw Accel",
+  "description": "Precision mouse acceleration curve lab, custom LUT editor, PC settings.json I/O, and live aim sandbox for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
